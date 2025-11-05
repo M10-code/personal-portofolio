@@ -1,0 +1,147 @@
+   <style>
+.owl-carousel .item {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    margin: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.owl-carousel .item:hover {
+    transform: translateY(-10px);
+}
+
+.owl-carousel .item h5 {
+    font-weight: 600;
+}
+
+.owl-carousel .item small {
+    color: #999;
+}
+
+.owl-carousel .item span {
+    display: block;
+    margin-top: 15px;
+    color: #555;
+}
+
+.owl-carousel .item svg {
+    margin-bottom: 15px;
+}
+
+.owl-nav button {
+    position: absolute;
+    top: 40%;
+    background: #007bff;
+    color: #fff;
+    border-radius: 50%;
+    padding: 10px 15px;
+    border: none;
+}
+
+.owl-nav button.owl-prev {
+    left: -25px;
+}
+
+.owl-nav button.owl-next {
+    right: -25px;
+}
+
+.owl-dots {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.owl-dots .owl-dot span {
+    width: 12px;
+    height: 12px;
+    background: #ccc;
+    display: inline-block;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.owl-dots .owl-dot.active span {
+    background: #007bff;
+}
+</style>
+
+   
+   <div class="bg-light py-5">
+            <div class="container py-5">
+                <h2 class="fw-bold pb-5">What people say?</h2>
+                <div class="owl-carousel owl-carousel owl-theme">
+                    <div class="item text-center rounded bg-white p-5 text-secondary">
+                        <svg class="rounded-circle" width="120px" height="120px" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                            <rect width="100%" height="100%" fill="#699"></rect>
+                            <text x="50%" y="50%" dominant-baseline="middle" stroke="white" text-anchor="middle">120 X 120</text>
+                        </svg>
+                        <!-- <img class="rounded-circle w-auto mx-auto" src="assets/img/people-1.png"> -->
+                        <h5 class="mb-0 pt-3">Maria Hernandez</h5>
+                        <small class="d-block">London, UK</small>
+                        <span class="fs-6 fst-italic"><i class="fa-solid fa-quote-left pe-2 fs-1"></i>Suspendisse at urna fermentum, venenatis justo sed, interdum enim. Vivamus ut finibus est, et pulvinar odio.</span>
+                    </div>
+                    <div class="item text-center rounded bg-white p-5 text-secondary">
+                        <svg class="rounded-circle" width="120px" height="120px" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                            <rect width="100%" height="100%" fill="#996"></rect>
+                            <text x="50%" y="50%" dominant-baseline="middle" stroke="white" text-anchor="middle">120 X 120</text>
+                        </svg>
+                        <!-- <img class="rounded-circle w-auto mx-auto" src="assets/img/people-2.png"> -->
+                        <h5 class="mb-0 pt-3">Maria Hernandez</h5>
+                        <small class="d-block">London, UK</small>
+                        <span class="fs-6 fst-italic"><i class="fa-solid fa-quote-left pe-2 fs-1"></i>Suspendisse at urna fermentum, venenatis justo sed, interdum enim. Vivamus ut finibus est, et pulvinar odio.</span>
+                    </div>
+                    <div class="item text-center rounded bg-white p-5 text-secondary">
+                        <svg class="rounded-circle" width="120px" height="120px" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                            <rect width="100%" height="100%" fill="#969"></rect>
+                            <text x="50%" y="50%" dominant-baseline="middle" stroke="white" text-anchor="middle">120 X 120</text>
+                        </svg>
+                        <!-- <img class="rounded-circle w-auto mx-auto" src="assets/img/people-3.png"> -->
+                        <h5 class="mb-0 pt-3">Maria Hernandez</h5>
+                        <small class="d-block">London, UK</small>
+                        <span class="fs-6 fst-italic"><i class="fa-solid fa-quote-left pe-2 fs-1"></i>Suspendisse at urna fermentum, venenatis justo sed, interdum enim. Vivamus ut finibus est, et pulvinar odio.</span>
+                    </div>
+                    <div class="item text-center rounded bg-white p-5 text-secondary">
+                        <svg class="rounded-circle" width="120px" height="120px" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                            <rect width="100%" height="100%" fill="#669"></rect>
+                            <text x="50%" y="50%" dominant-baseline="middle" stroke="white" text-anchor="middle">120 X 120</text>
+                        </svg>
+                        <!-- <img class="rounded-circle w-auto mx-auto" src="assets/img/people-4.png"> -->
+                        <h5 class="mb-0 pt-3">Maria Hernandez</h5>
+                        <small class="d-block">London, UK</small>
+                        <span class="fs-6 fst-italic"><i class="fa-solid fa-quote-left pe-2 fs-1"></i>Suspendisse at urna fermentum, venenatis justo sed, interdum enim. Vivamus ut finibus est, et pulvinar odio.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <script>
+$(document).ready(function(){
+  $(".owl-carousel").owlCarousel({
+      loop:true,
+      margin:20,
+      nav:true,
+      dots:true,
+      autoplay:true,
+      autoplayTimeout:5000,
+      autoplayHoverPause:true,
+      responsive:{
+          0:{
+              items:1
+          },
+          576:{
+              items:1
+          },
+          768:{
+              items:2
+          },
+          992:{
+              items:3
+          }
+      }
+  });
+});
+</script>
